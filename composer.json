@@ -1,0 +1,13 @@
+{
+    "name": "attendance/system",
+    "description": "Attendance Monitoring System",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Admin"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.5"
+    }
+}
